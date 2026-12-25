@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "Monitoring and Evaluation Digital Ecosystem Guide",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Generic guide to a small monitoring system that moves data from mobile forms to a reporting dashboard (system design, indicator register and counting rules, implementation roadmap), with a standard operating procedure for a participatory household assessment using proportionate sampling.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "monitoring and evaluation",
+    "digital systems",
+    "indicator register",
+    "sampling",
+    "standard operating procedure"
+  ]
+}
