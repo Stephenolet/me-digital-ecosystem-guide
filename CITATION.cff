@@ -5,6 +5,8 @@ type: software
 version: 0.1.0
 date-released: 2026-12-25
 license: MIT
+doi: 10.5281/zenodo.25639781
+repository-code: "https://github.com/Stephenolet/me-digital-ecosystem-guide"
 authors:
   - family-names: Olet
     given-names: Stephen Charles
